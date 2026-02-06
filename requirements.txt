@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+biopython
+openai
+translators
+thefuzz
+python-Levenshtein
